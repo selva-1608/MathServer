@@ -133,10 +133,9 @@ urlpatterns = [
 ]
 ```
 ## SERVER SIDE PROCESSING:
-
+![alt text](web.3..png)
 
 ## HOMEPAGE:
-![alt text](<Screenshot 2026-12-02 000023.png>)
-
+![alt text](web.3.png)
 ## RESULT:
 The program for performing server side processing is completed successfully.
